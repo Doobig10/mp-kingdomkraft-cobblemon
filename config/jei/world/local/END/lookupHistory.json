@@ -1,0 +1,16 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"phantasm:crystalily"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:pome"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:subwoofer_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:behemoth_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:chorus_fruit_salad"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:crystalline_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:crystalline_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:crystalline_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:crystalline_shovel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:oblivine"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:oblifruit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:crystalline_hoe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"phantasm:void_crystal_block"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
